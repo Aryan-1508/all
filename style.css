@@ -1,0 +1,148 @@
+.title {
+  background-color: rgba(25, 25, 26, 0.952);
+  color: white;
+  text-align: center;
+  padding: 50px;
+  font-size: xx-large;
+  text-shadow: 2px 2px 4px #000000;
+}
+.subtitle {
+  font-size: large;
+}
+
+.sec {
+  background-color: white;
+  color: black;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 5px;
+  font-family: Arial, sans-serif;
+  align-items: center;
+  justify-content: center;
+  box-shadow: rgb(224, 221, 221) 0px 0px 10px;
+  width: 87%;
+  height: 170px;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+h2 {
+  text-align: center;
+  color: black;
+}
+p {
+  font-size: 18px;
+  color: black;
+  text-align: center;
+  margin: 10px 0;
+  justify-content: center;
+  align-items: center;
+}
+
+.third {
+  background-color: rgb(219, 239, 247);
+  color: black;
+  text-align: center;
+  padding: 20px;
+
+  margin-top: 30px;
+  justify-content: center;
+  align-items: center;
+  width: 87%;
+  height: 110px;
+}
+.one {
+  background-color: white;
+  color: black;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 5px;
+  box-shadow: rgb(224, 221, 221) 0px 0px 10px;
+  
+}
+.two {
+  background-color: white;
+  color: black;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 5px;
+  box-shadow: rgb(224, 221, 221) 0px 0px 10px;
+}
+.four {
+  background-color: rgba(238, 238, 154, 0.925);
+  color: black;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 5px;
+  box-shadow: rgb(224, 221, 221) 0px 0px 10px;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  width: 88%;
+  height: 200px;
+}
+.four .skill {
+  color: black;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 5px;
+  background-color: white;
+}
+.five {
+  background-color: rgba(225, 227, 238, 0.733);
+  color: black;
+  text-align: center;
+  padding: 20px;
+  font-size: large;
+  margin-top: 30px;
+  justify-content: center;
+  align-items: center;
+  width: 87%;
+}
+
+.project {
+  background-color: white;
+  color: black;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 5px;
+  box-shadow: rgb(224, 221, 221) 0px 0px 10px;
+}
+
+.six {
+  background-color: rgba(207, 252, 181, 0.733);
+  color: black;
+  text-align: center;
+  padding: 20px;
+  font-size: large;
+  margin-top: 30px;
+  justify-content: center;
+  align-items: center;
+  width: 87%;
+}
+.contact {
+  background-color: white;
+  color: black;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 5px;
+  box-shadow: rgb(224, 221, 221) 0px 0px 10px;
+}
+
+.footer {
+  background-color: rgba(25, 25, 26, 0.952);
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+  font-size: medium;
+  width: 100%;
+  height: 50px;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+}
